@@ -26,11 +26,19 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Devin Wessell** | _Story Designer_
 
+![](https://lh3.googleusercontent.com/HMB2JJ4oQy3LddHw3IhXLZIPvPOmlW91UFp__e6KT0pt_a7cbR8F7gVpDrcdmOm1qipmTA=s85)
+
 ### **Jian Wen** | _Level Designer / Programmer_
+
+![](https://lh3.googleusercontent.com/ttABSSCkeuX6gj5eNTjTQ61xL2j118j43OJ2-tsElq4kNcJqlp5Spu55A0nYVBPKtZAzosI=s126)
 
 ### **Rogelio Lara** | _Game Designer_
 
+![](https://lh3.googleusercontent.com/zk55sBL9klRmKhHEDxqdo2_ShvMDaEcbEOreAa51Oj_TpmQx2GmNisTQwnbkgBA_bSRqEg=s85)
+
 ### **Jonathan** | _Sound Designer_
+
+![](https://lh3.googleusercontent.com/ZhpxVpajsMbbTXJKCk4Su-3OoJ4XnwR2_55JrHEHEvz59wsdWlVw5EjYnJWIEO27ZwlLOA=s85)
 
 ### **Jose Martinez** | _Artist_
 
