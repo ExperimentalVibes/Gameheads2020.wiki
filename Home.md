@@ -21,7 +21,7 @@ is a tech training program that uses video game design, development and DevOps t
 
 [![Website](https://img.shields.io/website?label=3salaz.com&style=for-the-badge&url=https%3A%2F%2F3salaz.com)](https://3salaz.com) [![Twitter Follow](https://img.shields.io/twitter/follow/3salaz?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/esalaz415)
 
-<img width="150" src="https://scontent-sjc3-1.xx.fbcdn.net/v/t1.0-1/p480x480/46456260_783195925373613_2067578534531956736_n.jpg?_nc_cat=103&ccb=2&_nc_sid=7206a8&_nc_ohc=JwwcvAUgLlgAX9rgO0y&_nc_ht=scontent-sjc3-1.xx&tp=6&oh=b0d41b27d761debec1a113a433e2a070&oe=5FD198A9">
+<img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/erik-portfolio-img.JPG">
 
 
 ### **Devin Wessell** | _Story Designer_
@@ -30,17 +30,16 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Jian Wen** | _Level Designer / Programmer_
 
-<img width="150" src="https://lh3.googleusercontent.com/ttABSSCkeuX6gj5eNTjTQ61xL2j118j43OJ2-tsElq4kNcJqlp5Spu55A0nYVBPKtZAzosI=s126">
+<img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/jianwen-portfolio-img.png">
 
 ### **Rogelio Lara** | _Game Designer_
 
-<img width="150" src="https://lh3.googleusercontent.com/zk55sBL9klRmKhHEDxqdo2_ShvMDaEcbEOreAa51Oj_TpmQx2GmNisTQwnbkgBA_bSRqEg=s85">
+<img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/rogelio-portfolio-img.jpg">
 
-![]()
 
 ### **Jonathan** | _Sound Designer_
 
-<img width="150" src="https://lh3.googleusercontent.com/ZhpxVpajsMbbTXJKCk4Su-3OoJ4XnwR2_55JrHEHEvz59wsdWlVw5EjYnJWIEO27ZwlLOA=s85">
+<img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/jonathan-portfolio-img.jpg">
 
 
 ### **Jose Martinez** | _Artist_
