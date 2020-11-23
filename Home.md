@@ -32,6 +32,8 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Jian Wen** | _Level Designer / Programmer_
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/JianWen623?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/JianWen623)
+
 <img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/jianwen-portfolio-img.png">
 
 ### **Rogelio Lara** | _Game Designer_
