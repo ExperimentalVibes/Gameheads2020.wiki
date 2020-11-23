@@ -38,6 +38,8 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Rogelio Lara** | _Game Designer_
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/GamerLink7?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/GamerLink7)
+
 <img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/rogelio-portfolio-img.jpg">
 
 
