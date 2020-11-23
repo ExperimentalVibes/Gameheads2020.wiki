@@ -52,3 +52,6 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Jose Martinez** | _Artist_
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/Jo3martinez?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/Jo3martinez)
+
+
