@@ -45,6 +45,8 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Jonathan** | _Sound Designer_
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/xenoslayerlv426?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/xenoslayerlv426)
+
 <img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/jonathan-portfolio-img.jpg">
 
 
