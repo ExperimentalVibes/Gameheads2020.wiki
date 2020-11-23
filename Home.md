@@ -26,6 +26,8 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Devin Wessell** | _Story Designer_
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/DevinWessell?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/DevinWessell)
+
 <img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/devin-portfolio-img.png">
 
 ### **Jian Wen** | _Level Designer / Programmer_
