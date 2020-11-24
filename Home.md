@@ -19,7 +19,7 @@ is a tech training program that uses video game design, development and DevOps t
 
 ### **Erik Salazar** | _Project Manager / Programmer_
 
-[![Website](https://img.shields.io/website?label=3salaz.com&style=for-the-badge&url=https%3A%2F%2F3salaz.com)](https://3salaz.com) [![Twitter Follow](https://img.shields.io/twitter/follow/3salaz?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/3salaz_dev)
+[![Website](https://img.shields.io/website?label=3salaz.com&style=for-the-badge&url=https%3A%2F%2F3salaz.com)](https://3salaz.com) [![Twitter Follow](https://img.shields.io/twitter/follow/3salaz_dev?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/3salaz_dev)
 
 <img width="150" src="https://github.com/ExperimentalVibes/Gameheads2020/blob/main/Assets/Resources/media/erik-portfolio-img.JPG">
 
